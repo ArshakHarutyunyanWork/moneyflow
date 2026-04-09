@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+/* Green + white theme — semantic tokens (Tailwind v4 @theme) */
+@theme {
+  --color-background: #f8fcf9;
+  --color-foreground: #0f2918;
+  --color-primary: #15803d;
+  --color-primary-foreground: #ffffff;
+  --color-primary-muted: #dcfce7;
+  --color-card: #ffffff;
+  --color-muted: #64748b;
+  --color-border: #bbf7d0;
+  --color-destructive: #b91c1c;
+  --color-destructive-foreground: #ffffff;
+  --font-sans: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji';
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
